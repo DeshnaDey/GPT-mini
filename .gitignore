@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual envs / editor
+.idea/
+.vscode/
+.DS_Store
+
+# Training artifacts
+model.pt
+*.ckpt
+more.txt
+
+# Dataset (downloaded by the user, not source)
+input.txt
+
+# Node / Next.js (frontend has its own .gitignore too)
+node_modules/
+.next/
+out/
+*.log
+.env*.local
